@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="AI OFFICE – Dein mobiles KI-Büro">
+<link rel="manifest" href="manifest.webmanifest">
+<title>AI OFFICE 1.0</title>
+<style>
+:root{--bg:#070b14;--panel:#0d1525;--panel2:#101d32;--line:#1b3558;--blue:#16b8ff;--cyan:#4ee7ff;--text:#eaf5ff;--muted:#91a9c5;--green:#42e6a4;--amber:#ffc857;--red:#ff6b85}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12345a 0%,#070b14 55%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}
+.app{max-width:760px;margin:auto;padding:16px 14px 90px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 2px 18px}
+.brand{display:flex;align-items:center;gap:10px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#123b64,#07111f);border:1px solid #1c8bce;display:grid;place-items:center;box-shadow:0 0 22px #00aaff33;font-weight:900;color:var(--cyan);font-size:20px}
+h1{font-size:18px;letter-spacing:2px;margin:0}.sub{font-size:10px;color:var(--muted);letter-spacing:1.6px;margin-top:3px}
+.lang{border:1px solid var(--line);background:#0b1728;color:var(--cyan);border-radius:10px;padding:9px 11px;font-weight:700}
+.hero{border:1px solid #17649a;background:linear-gradient(120deg,#0d2340dd,#0a1425ee);border-radius:20px;padding:18px;box-shadow:0 0 32px #009dff13}
+.eyebrow{font-size:10px;letter-spacing:2px;color:var(--cyan);font-weight:800}.hero h2{font-size:24px;margin:8px 0}.hero p{margin:0;color:#a9bfd8;font-size:13px;line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}.stat{background:#071321;border:1px solid #1a3b5c;border-radius:12px;padding:11px}.stat b{display:block;font-size:19px;color:var(--cyan)}.stat span{font-size:10px;color:var(--muted)}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:23px 2px 11px}.section-head h3{margin:0;font-size:15px;letter-spacing:.3px}.tiny{color:var(--muted);font-size:11px}
+.agents{display:grid;grid-template-columns:1fr 1fr;gap:10px}.agent,.card{background:linear-gradient(145deg,#101d30,#0b1423);border:1px solid var(--line);border-radius:15px;padding:13px}
+.agent-top{display:flex;align-items:center;gap:9px}.agent-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:#082a43;border:1px solid #12618d;color:var(--cyan);font-size:17px}
+.agent h4{margin:0;font-size:12px;letter-spacing:.4px}.role{font-size:10px;color:var(--muted);margin-top:3px}.agent p{font-size:11px;color:#a9bdd3;line-height:1.4;margin:10px 0 0}.status{display:inline-flex;align-items:center;gap:5px;color:var(--green);font-size:10px;margin-top:10px}.dot{width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.actions{display:flex;gap:8px;margin-top:12px}.btn{border:1px solid #1676aa;background:#09253c;color:var(--cyan);border-radius:10px;padding:10px 12px;font-weight:700;font-size:12px}.btn.primary{background:linear-gradient(90deg,#087cc1,#00a9e8);color:#00101c;border:0;box-shadow:0 0 18px #00aaff2c}.btn.ghost{background:transparent;border-color:var(--line);color:var(--muted)}.btn.danger{border-color:#713044;color:#ff9bad;background:#26111a}
+.full{width:100%}
+.field{width:100%;background:#07111e;border:1px solid #234362;border-radius:10px;color:var(--text);padding:12px;outline:none}.field:focus{border-color:var(--blue);box-shadow:0 0 0 2px #16b8ff20}textarea.field{min-height:88px;resize:vertical}
+.formrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.label{display:block;color:var(--muted);font-size:11px;margin:12px 0 6px}
+.task{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid #172b43}.task:last-child{border:0}.task-main{flex:1;min-width:0}.task-title{font-size:12px;font-weight:700;overflow-wrap:anywhere}.task-meta{font-size:10px;color:var(--muted);margin-top:5px}.pill{display:inline-block;border:1px solid #235477;border-radius:20px;padding:4px 7px;color:var(--cyan);font-size:9px;margin-top:6px}.pill.wait{color:var(--amber);border-color:#715c2c}.pill.done{color:var(--green);border-color:#216b54}
+.approval{border:1px solid #69552a;background:#201b11;border-radius:12px;padding:12px;margin:9px 0}.approval b{font-size:12px}.approval p{font-size:11px;color:#c6b995;line-height:1.4}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#07101eF2;border-top:1px solid #1b3558;backdrop-filter:blur(16px);display:flex;justify-content:center;z-index:5;padding:8px 4px calc(8px + env(safe-area-inset-bottom))}
+.navinner{display:grid;grid-template-columns:repeat(4,1fr);width:min(760px,100%);gap:4px}.nav button{border:0;background:transparent;color:#7892ae;font-size:10px;padding:7px 2px;border-radius:9px}.nav button span{display:block;font-size:17px;margin-bottom:3px}.nav button.active{background:#0b2942;color:var(--cyan)}
+.view{display:none}.view.active{display:block}.empty{color:var(--muted);font-size:12px;text-align:center;padding:22px 8px}
+.note{font-size:10px;color:#7892ae;line-height:1.5;margin-top:12px}
+.toast{position:fixed;bottom:78px;left:50%;transform:translateX(-50%);background:#12304a;border:1px solid #168bc5;color:#eafaff;border-radius:10px;padding:10px 14px;font-size:12px;display:none;z-index:10;max-width:90vw}
+@media(min-width:600px){.agents{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="brand"><div class="logo">A</div><div><h1>AI OFFICE</h1><div class="sub">PERSONAL AI WORKSPACE · 1.0</div></div></div>
+ <button class="lang" id="langBtn" aria-label="Change language">DE / EN</button>
+</header>
+
+<main>
+<section class="view active" id="dashboard">
+ <div class="hero">
+  <div class="eyebrow" data-i="workspace">DEIN DIGITALES BÜRO</div>
+  <h2 data-i="welcome">Willkommen zurück.</h2>
+  <p data-i="intro">Dein Team ist bereit. Erteile einen Auftrag und behalte alle wichtigen Entscheidungen unter deiner Kontrolle.</p>
+  <div class="stats">
+   <div class="stat"><b id="agentCount">5</b><span data-i="employees">Mitarbeiter</span></div>
+   <div class="stat"><b id="openCount">0</b><span data-i="openTasks">Offene Aufgaben</span></div>
+   <div class="stat"><b id="approvalCount">0</b><span data-i="approvals">Freigaben</span></div>
+  </div>
+ </div>
+ <div class="section-head"><h3 data-i="team">Dein Team</h3><span class="tiny" data-i="fiveReady">5 Rollen eingerichtet</span></div>
+ <div class="agents" id="dashboardAgents"></div>
+ <div class="section-head"><h3 data-i="quickTask">Schnellauftrag</h3></div>
+ <div class="card">
+  <label class="label" data-i="taskLabel">Was soll erledigt werden?</label>
+  <textarea class="field" id="quickText" data-placeholder="Beschreibe deinen Auftrag …" placeholder="Beschreibe deinen Auftrag …"></textarea>
+  <div class="formrow">
+   <div><label class="label" data-i="assignTo">Zuweisen an</label><select class="field" id="quickAgent"></select></div>
+   <div><label class="label" data-i="priority">Priorität</label><select class="field" id="quickPriority"><option value="Normal">Normal</option><option value="Hoch">Hoch</option></select></div>
+  </div>
+  <div class="actions"><button class="btn primary full" id="addQuick" data-i="createTask">Aufgabe anlegen</button></div>
+  <div class="note" data-i="localNote">Hinweis: Aufgaben werden lokal in diesem Browser gespeichert. Die Agenten führen noch keine echten externen KI-Abfragen aus.</div>
+ </div>
+</section>
+
+<section class="view" id="employees">
+ <div class="section-head"><h3 data-i="allAgents">KI-Mitarbeiter</h3><span class="tiny">AI TEAM / 05</span></div>
+ <div class="agents" id="allAgents"></div>
+</section>
+
+<section class="view" id="tasks">
+ <div class="section-head"><h3 data-i="taskCenter">Aufgabenzentrale</h3><span class="tiny" id="taskSummary"></span></div>
+ <div class="card" id="taskList"></div>
+</section>
+
+<section class="view" id="approvals">
+ <div class="section-head"><h3 data-i="approvalCenter">Deine Freigaben</h3><span class="tiny" data-i="youDecide">DU ENTSCHEIDEST</span></div>
+ <div class="card" id="approvalList"></div>
+ <div class="note" data-i="approvalNote">In dieser Version sind Freigaben ein lokales Demo- und Kontrollsystem. Keine Nachricht oder Zahlung wird automatisch versendet.</div>
+</section>
+</main>
+</div>
+
+<nav class="nav"><div class="navinner">
+ <button class="active" data-view="dashboard"><span>⌂</span><i data-i="navHome">Start</i></button>
+ <button data-view="employees"><span>♙</span><i data-i="navTeam">Team</i></button>
+ <button data-view="tasks"><span>☷</span><i data-i="navTasks">Aufgaben</i></button>
+ <button data-view="approvals"><span>◇</span><i data-i="navApprovals">Freigaben</i></button>
+</div></nav>
+<div class="toast" id="toast"></div>
+<script>
+const agents=[
+ {id:"manager",icon:"◈",name:"OFFICE MANAGER",role:{de:"Teamleitung & Koordination",en:"Team leadership & coordination"},desc:{de:"Nimmt Aufträge entgegen, strukturiert Arbeit und erstellt Statusberichte.",en:"Receives requests, structures work and prepares status reports."}},
+ {id:"research",icon:"⌕",name:"RESEARCH AGENT",role:{de:"Recherche & Marktanalyse",en:"Research & market analysis"},desc:{de:"Untersucht Themen, Anbieter, Märkte und potenzielle Kunden.",en:"Investigates topics, providers, markets and potential customers."}},
+ {id:"office",icon:"▤",name:"OFFICE AGENT",role:{de:"Dokumente & Kommunikation",en:"Documents & communication"},desc:{de:"Entwirft E-Mails, Angebote, Briefe und organisatorische Unterlagen.",en:"Drafts emails, proposals, letters and office documents."}},
+ {id:"marketing",icon:"✧",name:"MARKETING AGENT",role:{de:"Werbung & Wachstum",en:"Marketing & growth"},desc:{de:"Entwickelt Kampagnen, Social Posts und Ideen zur Kundengewinnung.",en:"Develops campaigns, social posts and customer acquisition ideas."}},
+ {id:"finance",icon:"◫",name:"FINANCE & CONTROL",role:{de:"Zahlen & Qualitätskontrolle",en:"Finance & quality control"},desc:{de:"Erstellt Kostenübersichten, prüft Ergebnisse und markiert Risiken.",en:"Creates cost summaries, checks results and flags risks."}}
+];
+const words={
+ de:{workspace:"DEIN DIGITALES BÜRO",welcome:"Willkommen zurück.",intro:"Dein Team ist bereit. Erteile einen Auftrag und behalte alle wichtigen Entscheidungen unter deiner Kontrolle.",employees:"Mitarbeiter",openTasks:"Offene Aufgaben",approvals:"Freigaben",team:"Dein Team",fiveReady:"5 Rollen eingerichtet",quickTask:"Schnellauftrag",taskLabel:"Was soll erledigt werden?",assignTo:"Zuweisen an",priority:"Priorität",createTask:"Aufgabe anlegen",localNote:"Hinweis: Aufgaben werden lokal in diesem Browser gespeichert. Die Agenten führen noch keine echten externen KI-Abfragen aus.",allAgents:"KI-Mitarbeiter",taskCenter:"Aufgabenzentrale",approvalCenter:"Deine Freigaben",youDecide:"DU ENTSCHEIDEST",approvalNote:"In dieser Version sind Freigaben ein lokales Demo- und Kontrollsystem. Keine Nachricht oder Zahlung wird automatisch versendet.",navHome:"Start",navTeam:"Team",navTasks:"Aufgaben",navApprovals:"Freigaben",online:"Einsatzbereit",newTask:"Neue Aufgabe",normal:"Normal",high:"Hoch",pending:"Wartet auf Bearbeitung",done:"Erledigt",emptyTasks:"Noch keine Aufgaben. Lege deinen ersten Auftrag an.",emptyApprovals:"Aktuell sind keine Freigaben offen.",approve:"Genehmigen",reject:"Ablehnen",complete:"Als erledigt markieren",created:"Aufgabe wurde angelegt.",required:"Bitte beschreibe zuerst deinen Auftrag.",deleted:"Aufgabe abgelehnt.",approved:"Freigabe erteilt.",taskDone:"Aufgabe abgeschlossen.",task:"Aufgabe",status:"Status",assigned:"Zuständig",remove:"Entfernen",needsApproval:"Freigabe erforderlich"},
+ en:{workspace:"YOUR DIGITAL OFFICE",welcome:"Welcome back.",intro:"Your team is ready. Assign a task and keep every important decision under your control.",employees:"Employees",openTasks:"Open tasks",approvals:"Approvals",team:"Your team",fiveReady:"5 roles configured",quickTask:"Quick task",taskLabel:"What needs to be done?",assignTo:"Assign to",priority:"Priority",createTask:"Create task",localNote:"Note: Tasks are stored locally in this browser. Agents do not yet make live external AI requests.",allAgents:"AI employees",taskCenter:"Task center",approvalCenter:"Your approvals",youDecide:"YOU DECIDE",approvalNote:"In this version, approvals are a local demo and control system. No message or payment is sent automatically.",navHome:"Home",navTeam:"Team",navTasks:"Tasks",navApprovals:"Approvals",online:"Ready",newTask:"New task",normal:"Normal",high:"High",pending:"Waiting",done:"Completed",emptyTasks:"No tasks yet. Create your first assignment.",emptyApprovals:"There are no pending approvals.",approve:"Approve",reject:"Reject",complete:"Mark complete",created:"Task created.",required:"Please describe your task first.",deleted:"Task rejected.",approved:"Approval granted.",taskDone:"Task completed.",task:"Task",status:"Status",assigned:"Assigned",remove:"Remove",needsApproval:"Approval required"}
+};
+let lang=localStorage.getItem("aio_lang")||"de", tasks=JSON.parse(localStorage.getItem("aio_tasks")||"[]"), approvals=JSON.parse(localStorage.getItem("aio_approvals")||"[]");
+const t=k=>words[lang][k]||k, agentName=id=>agents.find(a=>a.id===id)?.name||id;
+function save(){localStorage.setItem("aio_tasks",JSON.stringify(tasks));localStorage.setItem("aio_approvals",JSON.stringify(approvals));render()}
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.style.display="block";setTimeout(()=>el.style.display="none",2200)}
+function agentCard(a){return `<article class="agent"><div class="agent-top"><div class="agent-icon">${a.icon}</div><div><h4>${a.name}</h4><div class="role">${a.role[lang]}</div></div></div><p>${a.desc[lang]}</p><div class="status"><span class="dot"></span>${t("online")}</div></article>`}
+function render(){
+ document.getElementById("dashboardAgents").innerHTML=agents.slice(0,4).map(agentCard).join("");
+ document.getElementById("allAgents").innerHTML=agents.map(agentCard).join("");
+ document.getElementById("agentCount").textContent=agents.length;
+ document.getElementById("openCount").textContent=tasks.filter(x=>x.status!=="done"&&x.status!=="rejected").length;
+ document.getElementById("approvalCount").textContent=approvals.filter(x=>x.status==="pending").length;
+ const list=document.getElementById("taskList");
+ if(!tasks.length) list.innerHTML=`<div class="empty">${t("emptyTasks")}</div>`;
+ else list.innerHTML=tasks.slice().reverse().map(x=>`<div class="task"><div class="task-main"><div class="task-title">${esc(x.text)}</div><div class="task-meta">${t("assigned")}: ${agentName(x.agent)} · ${x.priority}</div><span class="pill ${x.status==="done"?"done":""}">${x.status==="done"?t("done"):t("pending")}</span></div>${x.status!=="done"&&x.status!=="rejected"?`<button class="btn" onclick="completeTask('${x.id}')">${t("complete")}</button>`:""}</div>`).join("");
+ const al=document.getElementById("approvalList"), pending=approvals.filter(x=>x.status==="pending");
+ al.innerHTML=pending.length?pending.map(x=>`<div class="approval"><b>${esc(x.title)}</b><p>${esc(x.detail)}</p><div class="actions"><button class="btn primary" onclick="approvalAction('${x.id}','approved')">${t("approve")}</button><button class="btn danger" onclick="approvalAction('${x.id}','rejected')">${t("reject")}</button></div></div>`).join(""):`<div class="empty">${t("emptyApprovals")}</div>`;
+ document.getElementById("taskSummary").textContent=tasks.length+"";
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function addTask(){const text=document.getElementById("quickText").value.trim();if(!text){toast(t("required"));return}const agent=document.getElementById("quickAgent").value,priority=document.getElementById("quickPriority").value;tasks.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),text,agent,priority,status:"open",created:Date.now()});document.getElementById("quickText").value="";save();toast(t("created"));showView("tasks")}
+function completeTask(id){tasks=tasks.map(x=>x.id===id?{...x,status:"done"}:x);save();toast(t("taskDone"))}
+function approvalAction(id,status){approvals=approvals.map(x=>x.id===id?{...x,status}:x);save();toast(status==="approved"?t("approved"):t("deleted"))}
+function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id));}
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.view)));
+document.getElementById("addQuick").addEventListener("click",addTask);
+document.getElementById("langBtn").addEventListener("click",()=>{lang=lang==="de"?"en":"de";localStorage.setItem("aio_lang",lang);applyLang();render()});
+function applyLang(){document.documentElement.lang=lang;document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i)});document.getElementById("quickText").placeholder=lang==="de"?"Beschreibe deinen Auftrag …":"Describe your assignment …";document.getElementById("quickAgent").innerHTML=agents.map(a=>`<option value="${a.id}">${a.name}</option>`).join("");document.getElementById("quickPriority").innerHTML=lang==="de"?'<option value="Normal">Normal</option><option value="Hoch">Hoch</option>':'<option value="Normal">Normal</option><option value="High">High</option>'}
+applyLang();render();
+if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script>
+</body></html>
