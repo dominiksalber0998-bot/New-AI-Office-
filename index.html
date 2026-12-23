@@ -4,138 +4,265 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#070b14">
-<meta name="description" content="AI OFFICE – Dein mobiles KI-Büro">
-<link rel="manifest" href="manifest.webmanifest">
-<title>AI OFFICE 1.0</title>
+<meta name="description" content="AI OFFICE – Global Dropshipping Command Center">
+<title>AI OFFICE – Dropshipping Edition 1.0</title>
 <style>
 :root{--bg:#070b14;--panel:#0d1525;--panel2:#101d32;--line:#1b3558;--blue:#16b8ff;--cyan:#4ee7ff;--text:#eaf5ff;--muted:#91a9c5;--green:#42e6a4;--amber:#ffc857;--red:#ff6b85}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12345a 0%,#070b14 55%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
-button,input,textarea,select{font:inherit}button{cursor:pointer}
-.app{max-width:760px;margin:auto;padding:16px 14px 90px}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:820px;margin:auto;padding:16px 14px 90px}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 2px 18px}
 .brand{display:flex;align-items:center;gap:10px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#123b64,#07111f);border:1px solid #1c8bce;display:grid;place-items:center;box-shadow:0 0 22px #00aaff33;font-weight:900;color:var(--cyan);font-size:20px}
-h1{font-size:18px;letter-spacing:2px;margin:0}.sub{font-size:10px;color:var(--muted);letter-spacing:1.6px;margin-top:3px}
+h1{font-size:18px;letter-spacing:2px;margin:0}.sub{font-size:10px;color:var(--muted);letter-spacing:1.3px;margin-top:3px}
 .lang{border:1px solid var(--line);background:#0b1728;color:var(--cyan);border-radius:10px;padding:9px 11px;font-weight:700}
 .hero{border:1px solid #17649a;background:linear-gradient(120deg,#0d2340dd,#0a1425ee);border-radius:20px;padding:18px;box-shadow:0 0 32px #009dff13}
 .eyebrow{font-size:10px;letter-spacing:2px;color:var(--cyan);font-weight:800}.hero h2{font-size:24px;margin:8px 0}.hero p{margin:0;color:#a9bfd8;font-size:13px;line-height:1.5}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}.stat{background:#071321;border:1px solid #1a3b5c;border-radius:12px;padding:11px}.stat b{display:block;font-size:19px;color:var(--cyan)}.stat span{font-size:10px;color:var(--muted)}
-.section-head{display:flex;align-items:center;justify-content:space-between;margin:23px 2px 11px}.section-head h3{margin:0;font-size:15px;letter-spacing:.3px}.tiny{color:var(--muted);font-size:11px}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:23px 2px 11px;gap:8px}.section-head h3{margin:0;font-size:15px;letter-spacing:.3px}.tiny{color:var(--muted);font-size:11px}
 .agents{display:grid;grid-template-columns:1fr 1fr;gap:10px}.agent,.card{background:linear-gradient(145deg,#101d30,#0b1423);border:1px solid var(--line);border-radius:15px;padding:13px}
 .agent-top{display:flex;align-items:center;gap:9px}.agent-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:#082a43;border:1px solid #12618d;color:var(--cyan);font-size:17px}
 .agent h4{margin:0;font-size:12px;letter-spacing:.4px}.role{font-size:10px;color:var(--muted);margin-top:3px}.agent p{font-size:11px;color:#a9bdd3;line-height:1.4;margin:10px 0 0}.status{display:inline-flex;align-items:center;gap:5px;color:var(--green);font-size:10px;margin-top:10px}.dot{width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
-.actions{display:flex;gap:8px;margin-top:12px}.btn{border:1px solid #1676aa;background:#09253c;color:var(--cyan);border-radius:10px;padding:10px 12px;font-weight:700;font-size:12px}.btn.primary{background:linear-gradient(90deg,#087cc1,#00a9e8);color:#00101c;border:0;box-shadow:0 0 18px #00aaff2c}.btn.ghost{background:transparent;border-color:var(--line);color:var(--muted)}.btn.danger{border-color:#713044;color:#ff9bad;background:#26111a}
-.full{width:100%}
-.field{width:100%;background:#07111e;border:1px solid #234362;border-radius:10px;color:var(--text);padding:12px;outline:none}.field:focus{border-color:var(--blue);box-shadow:0 0 0 2px #16b8ff20}textarea.field{min-height:88px;resize:vertical}
-.formrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.label{display:block;color:var(--muted);font-size:11px;margin:12px 0 6px}
-.task{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid #172b43}.task:last-child{border:0}.task-main{flex:1;min-width:0}.task-title{font-size:12px;font-weight:700;overflow-wrap:anywhere}.task-meta{font-size:10px;color:var(--muted);margin-top:5px}.pill{display:inline-block;border:1px solid #235477;border-radius:20px;padding:4px 7px;color:var(--cyan);font-size:9px;margin-top:6px}.pill.wait{color:var(--amber);border-color:#715c2c}.pill.done{color:var(--green);border-color:#216b54}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.btn{border:1px solid #1676aa;background:#09253c;color:var(--cyan);border-radius:10px;padding:10px 12px;font-weight:700;font-size:12px}.btn.primary{background:linear-gradient(90deg,#087cc1,#00a9e8);color:#00101c;border:0;box-shadow:0 0 18px #00aaff2c}.btn.ghost{background:transparent;border-color:var(--line);color:var(--muted)}.btn.danger{border-color:#713044;color:#ff9bad;background:#26111a}.btn:disabled{opacity:.55;cursor:not-allowed}.full{width:100%}
+.field{width:100%;background:#07111e;border:1px solid #234362;border-radius:10px;color:var(--text);padding:12px;outline:none}.field:focus{border-color:var(--blue);box-shadow:0 0 0 2px #16b8ff20}textarea.field{min-height:88px;resize:vertical}.label{display:block;color:var(--muted);font-size:11px;margin:12px 0 6px}
+.formrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.task{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid #172b43}.task:last-child{border:0}.task-main{flex:1;min-width:0}.task-title{font-size:12px;font-weight:700;overflow-wrap:anywhere}.task-meta{font-size:10px;color:var(--muted);margin-top:5px}.pill{display:inline-block;border:1px solid #235477;border-radius:20px;padding:4px 7px;color:var(--cyan);font-size:9px;margin-top:6px}.pill.wait{color:var(--amber);border-color:#715c2c}.pill.done{color:var(--green);border-color:#216b54}
 .approval{border:1px solid #69552a;background:#201b11;border-radius:12px;padding:12px;margin:9px 0}.approval b{font-size:12px}.approval p{font-size:11px;color:#c6b995;line-height:1.4}
-.nav{position:fixed;bottom:0;left:0;right:0;background:#07101eF2;border-top:1px solid #1b3558;backdrop-filter:blur(16px);display:flex;justify-content:center;z-index:5;padding:8px 4px calc(8px + env(safe-area-inset-bottom))}
-.navinner{display:grid;grid-template-columns:repeat(4,1fr);width:min(760px,100%);gap:4px}.nav button{border:0;background:transparent;color:#7892ae;font-size:10px;padding:7px 2px;border-radius:9px}.nav button span{display:block;font-size:17px;margin-bottom:3px}.nav button.active{background:#0b2942;color:var(--cyan)}
-.view{display:none}.view.active{display:block}.empty{color:var(--muted);font-size:12px;text-align:center;padding:22px 8px}
-.note{font-size:10px;color:#7892ae;line-height:1.5;margin-top:12px}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#07101ef2;border-top:1px solid #1b3558;backdrop-filter:blur(16px);display:flex;justify-content:center;z-index:5;padding:8px 4px calc(8px + env(safe-area-inset-bottom))}
+.navinner{display:grid;grid-template-columns:repeat(5,1fr);width:min(820px,100%);gap:3px}.nav button{border:0;background:transparent;color:#7892ae;font-size:9px;padding:7px 2px;border-radius:9px}.nav button span{display:block;font-size:17px;margin-bottom:3px}.nav button.active{background:#0b2942;color:var(--cyan)}
+.view{display:none}.view.active{display:block}.empty{color:var(--muted);font-size:12px;text-align:center;padding:22px 8px}.note{font-size:10px;color:#7892ae;line-height:1.5;margin-top:12px}
 .toast{position:fixed;bottom:78px;left:50%;transform:translateX(-50%);background:#12304a;border:1px solid #168bc5;color:#eafaff;border-radius:10px;padding:10px 14px;font-size:12px;display:none;z-index:10;max-width:90vw}
+.output{white-space:pre-wrap;overflow-wrap:anywhere;background:#07111e;border:1px solid #234362;border-radius:10px;padding:12px;font-size:12px;line-height:1.55;color:#dcecff;min-height:60px;margin-top:10px}
+.notice{border:1px solid #715c2c;background:#201b11;color:#f6d995;border-radius:11px;padding:11px;font-size:11px;line-height:1.5;margin-top:12px}
+.success{border-color:#216b54;background:#0b211b;color:#9cf2cf}
+.metric-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.metric{background:#071321;border:1px solid #1a3b5c;border-radius:10px;padding:10px}.metric b{display:block;color:var(--cyan);font-size:16px}.metric span{font-size:10px;color:var(--muted)}
+.tabs{display:flex;gap:7px;overflow:auto;padding:2px 0 8px}.tabs button{white-space:nowrap}
+a{color:var(--cyan)}
 @media(min-width:600px){.agents{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
 <div class="app">
 <header>
- <div class="brand"><div class="logo">A</div><div><h1>AI OFFICE</h1><div class="sub">PERSONAL AI WORKSPACE · 1.0</div></div></div>
+ <div class="brand"><div class="logo">A</div><div><h1>AI OFFICE</h1><div class="sub">GLOBAL DROPSHIPPING · 1.0</div></div></div>
  <button class="lang" id="langBtn" aria-label="Change language">DE / EN</button>
 </header>
-
 <main>
 <section class="view active" id="dashboard">
  <div class="hero">
-  <div class="eyebrow" data-i="workspace">DEIN DIGITALES BÜRO</div>
-  <h2 data-i="welcome">Willkommen zurück.</h2>
-  <p data-i="intro">Dein Team ist bereit. Erteile einen Auftrag und behalte alle wichtigen Entscheidungen unter deiner Kontrolle.</p>
+  <div class="eyebrow">GLOBAL DROPSHIPPING COMMAND CENTER</div>
+  <h2 data-i="welcome">Dein digitales Dropshipping-Büro.</h2>
+  <p data-i="intro">Finde Produktchancen, bereite Shops vor und plane Marketing – mit deiner Freigabe bei wichtigen Aktionen.</p>
   <div class="stats">
-   <div class="stat"><b id="agentCount">5</b><span data-i="employees">Mitarbeiter</span></div>
-   <div class="stat"><b id="openCount">0</b><span data-i="openTasks">Offene Aufgaben</span></div>
+   <div class="stat"><b id="agentCount">5</b><span data-i="employees">KI-Agenten</span></div>
+   <div class="stat"><b id="productCount">0</b><span data-i="products">Produktideen</span></div>
    <div class="stat"><b id="approvalCount">0</b><span data-i="approvals">Freigaben</span></div>
   </div>
  </div>
- <div class="section-head"><h3 data-i="team">Dein Team</h3><span class="tiny" data-i="fiveReady">5 Rollen eingerichtet</span></div>
+ <div class="section-head"><h3 data-i="team">Dein KI-Team</h3><span class="tiny">5 AGENTS</span></div>
  <div class="agents" id="dashboardAgents"></div>
  <div class="section-head"><h3 data-i="quickTask">Schnellauftrag</h3></div>
  <div class="card">
   <label class="label" data-i="taskLabel">Was soll erledigt werden?</label>
-  <textarea class="field" id="quickText" data-placeholder="Beschreibe deinen Auftrag …" placeholder="Beschreibe deinen Auftrag …"></textarea>
+  <textarea class="field" id="quickText" placeholder="z. B. Analysiere 5 Produktnischen für den Weltmarkt"></textarea>
   <div class="formrow">
    <div><label class="label" data-i="assignTo">Zuweisen an</label><select class="field" id="quickAgent"></select></div>
    <div><label class="label" data-i="priority">Priorität</label><select class="field" id="quickPriority"><option value="Normal">Normal</option><option value="Hoch">Hoch</option></select></div>
   </div>
   <div class="actions"><button class="btn primary full" id="addQuick" data-i="createTask">Aufgabe anlegen</button></div>
-  <div class="note" data-i="localNote">Hinweis: Aufgaben werden lokal in diesem Browser gespeichert. Die Agenten führen noch keine echten externen KI-Abfragen aus.</div>
+  <div class="note" data-i="taskNote">Aufgaben werden lokal gespeichert. Für echte KI-Ausführung nutze die Agenten-Tools.</div>
+ </div>
+ <div class="notice">0-€-Modus: Diese Version erstellt Analysen und Shop-/Marketingentwürfe. Sie garantiert keine Nachfrage, Lieferantenpreise oder Verkäufe. Externe Veröffentlichungen und Bestellungen benötigen deine Freigabe.</div>
+</section>
+
+<section class="view" id="agentsView">
+ <div class="section-head"><h3 data-i="allAgents">KI-Mitarbeiter</h3><span class="tiny">AI TEAM / 05</span></div>
+ <div class="agents" id="allAgents"></div>
+ <div class="section-head"><h3 data-i="agentWork">Agenten-Arbeitsplatz</h3></div>
+ <div class="card">
+  <label class="label" data-i="chooseAgent">Agent auswählen</label><select class="field" id="agentSelect"></select>
+  <label class="label" data-i="agentTask">Arbeitsauftrag</label>
+  <textarea class="field" id="agentPrompt" placeholder="Beschreibe genau, was der Agent erledigen soll."></textarea>
+  <div class="actions"><button class="btn primary full" id="runAgent" data-i="runAgent">Agent starten</button></div>
+  <div class="note" data-i="aiNote">Die KI-Antwort basiert auf dem Modellwissen. Ohne angebundene Live-Datenquellen sind Produkttrends, Lieferanten und Preise nicht live verifiziert.</div>
+  <div id="agentOutput" class="output">Hier erscheint das Ergebnis des Agenten.</div>
+  <button class="btn ghost full" id="saveAsApproval" style="display:none" data-i="requestApproval">Ergebnis zur Freigabe vorlegen</button>
  </div>
 </section>
 
-<section class="view" id="employees">
- <div class="section-head"><h3 data-i="allAgents">KI-Mitarbeiter</h3><span class="tiny">AI TEAM / 05</span></div>
- <div class="agents" id="allAgents"></div>
+<section class="view" id="productsView">
+ <div class="section-head"><h3 data-i="productFinder">AI Product Finder</h3><span class="tiny">GLOBAL</span></div>
+ <div class="card">
+  <label class="label" data-i="niche">Produktbereich / Nische</label>
+  <input class="field" id="productNiche" placeholder="Alle Bereiche oder z. B. Haustierzubehör">
+  <div class="formrow">
+   <div><label class="label" data-i="market">Zielmarkt</label><select class="field" id="productMarket"><option>Worldwide</option><option>European Union</option><option>United States</option><option>United Kingdom</option></select></div>
+   <div><label class="label" data-i="count">Anzahl Ideen</label><select class="field" id="productNumber"><option>5</option><option>10</option><option>20</option></select></div>
+  </div>
+  <div class="actions"><button class="btn primary full" id="findProducts" data-i="findProducts">Produktideen analysieren</button></div>
+  <div class="notice" data-i="researchWarning">Wichtig: Ohne Live-Recherche sind die Ergebnisse Hypothesen. Lieferanten, Preise, Nachfrage und rechtliche Anforderungen müssen anhand aktueller Quellen geprüft werden.</div>
+  <div id="productOutput" class="output">Deine Produktanalyse erscheint hier.</div>
+  <button class="btn ghost full" id="saveProductReport" style="display:none" data-i="saveProduct">Analyse als Produktprojekt speichern</button>
+ </div>
+ <div class="section-head"><h3 data-i="savedProducts">Gespeicherte Produktprojekte</h3></div>
+ <div class="card" id="productList"><div class="empty">Noch keine Produktprojekte gespeichert.</div></div>
 </section>
 
-<section class="view" id="tasks">
+<section class="view" id="storeView">
+ <div class="section-head"><h3 data-i="storeBuilder">AI Store Builder</h3><span class="tiny">DRAFT MODE</span></div>
+ <div class="card">
+  <label class="label" data-i="brandName">Marken- oder Shopname (optional)</label><input class="field" id="brandName" placeholder="z. B. NovaNest">
+  <label class="label" data-i="storeProduct">Produkt / Produktidee</label><textarea class="field" id="storeProduct" placeholder="Beschreibe das Produkt, die Zielgruppe und den Nutzen."></textarea>
+  <div class="formrow">
+   <div><label class="label" data-i="tone">Markenstil</label><select class="field" id="brandTone"><option>Modern & minimal</option><option>Premium</option><option>Friendly</option><option>Bold & playful</option></select></div>
+   <div><label class="label" data-i="language">Shop-Sprache</label><select class="field" id="storeLanguage"><option>English</option><option>German</option><option>French</option><option>Spanish</option></select></div>
+  </div>
+  <div class="actions"><button class="btn primary full" id="buildStore" data-i="buildStore">Shop-Konzept erstellen</button></div>
+  <div id="storeOutput" class="output">Hier erscheint dein Shop-Konzept.</div>
+  <button class="btn ghost full" id="storeApproval" style="display:none" data-i="requestApproval">Konzept zur Freigabe vorlegen</button>
+ </div>
+</section>
+
+<section class="view" id="marketingView">
+ <div class="section-head"><h3 data-i="marketingStudio">AI Marketing Studio</h3><span class="tiny">CONTENT LAB</span></div>
+ <div class="card">
+  <label class="label" data-i="marketProduct">Produkt / Marke</label><input class="field" id="marketingProduct" placeholder="Produktname und Zielgruppe">
+  <div class="formrow">
+   <div><label class="label" data-i="channel">Kanal</label><select class="field" id="marketingChannel"><option>TikTok</option><option>Instagram</option><option>YouTube Shorts</option><option>Facebook</option><option>Multi-channel</option></select></div>
+   <div><label class="label" data-i="contentType">Inhalt</label><select class="field" id="marketingType"><option>30-day content plan</option><option>5 short video scripts</option><option>Ad campaign concepts</option><option>Product launch plan</option></select></div>
+  </div>
+  <div class="actions"><button class="btn primary full" id="makeMarketing" data-i="makeMarketing">Marketingplan erstellen</button></div>
+  <div id="marketingOutput" class="output">Dein Marketingentwurf erscheint hier.</div>
+  <button class="btn ghost full" id="marketingApproval" style="display:none" data-i="requestApproval">Entwurf zur Freigabe vorlegen</button>
+ </div>
+</section>
+
+<section class="view" id="tasksView">
  <div class="section-head"><h3 data-i="taskCenter">Aufgabenzentrale</h3><span class="tiny" id="taskSummary"></span></div>
- <div class="card" id="taskList"></div>
+ <div class="card" id="taskList"><div class="empty">Noch keine Aufgaben.</div></div>
 </section>
 
-<section class="view" id="approvals">
- <div class="section-head"><h3 data-i="approvalCenter">Deine Freigaben</h3><span class="tiny" data-i="youDecide">DU ENTSCHEIDEST</span></div>
- <div class="card" id="approvalList"></div>
- <div class="note" data-i="approvalNote">In dieser Version sind Freigaben ein lokales Demo- und Kontrollsystem. Keine Nachricht oder Zahlung wird automatisch versendet.</div>
+<section class="view" id="approvalsView">
+ <div class="section-head"><h3 data-i="approvalCenter">CEO-Freigaben</h3><span class="tiny" data-i="youDecide">DU ENTSCHEIDEST</span></div>
+ <div class="card" id="approvalList"><div class="empty">Keine offenen Freigaben.</div></div>
+ <div class="note" data-i="approvalNote">Freigaben dokumentieren deine Entscheidung. Sie veröffentlichen oder kaufen nichts automatisch.</div>
 </section>
 </main>
 </div>
-
 <nav class="nav"><div class="navinner">
  <button class="active" data-view="dashboard"><span>⌂</span><i data-i="navHome">Start</i></button>
- <button data-view="employees"><span>♙</span><i data-i="navTeam">Team</i></button>
- <button data-view="tasks"><span>☷</span><i data-i="navTasks">Aufgaben</i></button>
- <button data-view="approvals"><span>◇</span><i data-i="navApprovals">Freigaben</i></button>
+ <button data-view="agentsView"><span>♙</span><i data-i="navTeam">Agenten</i></button>
+ <button data-view="productsView"><span>⌕</span><i data-i="navProducts">Produkte</i></button>
+ <button data-view="storeView"><span>▣</span><i data-i="navStore">Shop</i></button>
+ <button data-view="marketingView"><span>✧</span><i data-i="navMarketing">Marketing</i></button>
 </div></nav>
 <div class="toast" id="toast"></div>
 <script>
+const WORKER_URL = "https://snowy-sunset-f1d1ai-office-api.dominiksalber0998-047.workers.dev";
 const agents=[
- {id:"manager",icon:"◈",name:"OFFICE MANAGER",role:{de:"Teamleitung & Koordination",en:"Team leadership & coordination"},desc:{de:"Nimmt Aufträge entgegen, strukturiert Arbeit und erstellt Statusberichte.",en:"Receives requests, structures work and prepares status reports."}},
- {id:"research",icon:"⌕",name:"RESEARCH AGENT",role:{de:"Recherche & Marktanalyse",en:"Research & market analysis"},desc:{de:"Untersucht Themen, Anbieter, Märkte und potenzielle Kunden.",en:"Investigates topics, providers, markets and potential customers."}},
- {id:"office",icon:"▤",name:"OFFICE AGENT",role:{de:"Dokumente & Kommunikation",en:"Documents & communication"},desc:{de:"Entwirft E-Mails, Angebote, Briefe und organisatorische Unterlagen.",en:"Drafts emails, proposals, letters and office documents."}},
- {id:"marketing",icon:"✧",name:"MARKETING AGENT",role:{de:"Werbung & Wachstum",en:"Marketing & growth"},desc:{de:"Entwickelt Kampagnen, Social Posts und Ideen zur Kundengewinnung.",en:"Develops campaigns, social posts and customer acquisition ideas."}},
- {id:"finance",icon:"◫",name:"FINANCE & CONTROL",role:{de:"Zahlen & Qualitätskontrolle",en:"Finance & quality control"},desc:{de:"Erstellt Kostenübersichten, prüft Ergebnisse und markiert Risiken.",en:"Creates cost summaries, checks results and flags risks."}}
+ {id:"manager",icon:"◈",name:"OFFICE MANAGER",role:{de:"Geschäftsleitung & Koordination",en:"Business leadership & coordination"},desc:{de:"Nimmt Aufträge entgegen, verteilt Aufgaben und erstellt Geschäftsberichte.",en:"Receives assignments, delegates work and prepares business reports."}},
+ {id:"research",icon:"⌕",name:"RESEARCH AGENT",role:{de:"Produkte & Lieferanten",en:"Products & suppliers"},desc:{de:"Analysiert Produktideen, Zielgruppen, Konkurrenz und Lieferanten-Prüfkriterien.",en:"Analyzes product ideas, audiences, competitors and supplier due-diligence."}},
+ {id:"office",icon:"▤",name:"OFFICE AGENT",role:{de:"Shop & Produktseiten",en:"Store & product pages"},desc:{de:"Erstellt Shop-Konzepte, Produkttexte, FAQs und Website-Entwürfe.",en:"Creates store concepts, product copy, FAQs and website drafts."}},
+ {id:"marketing",icon:"✧",name:"MARKETING AGENT",role:{de:"Marketing & Social Media",en:"Marketing & social media"},desc:{de:"Entwickelt Content, Kampagnen, Videoskripte und Redaktionspläne.",en:"Develops content, campaigns, video scripts and publishing calendars."}},
+ {id:"finance",icon:"◫",name:"FINANCE & CONTROL",role:{de:"Marge, Kosten & Risiken",en:"Margins, costs & risk"},desc:{de:"Berechnet Szenarien und prüft Kosten, Risiken und Datenqualität.",en:"Models margins and checks costs, risks and data quality."}}
 ];
 const words={
- de:{workspace:"DEIN DIGITALES BÜRO",welcome:"Willkommen zurück.",intro:"Dein Team ist bereit. Erteile einen Auftrag und behalte alle wichtigen Entscheidungen unter deiner Kontrolle.",employees:"Mitarbeiter",openTasks:"Offene Aufgaben",approvals:"Freigaben",team:"Dein Team",fiveReady:"5 Rollen eingerichtet",quickTask:"Schnellauftrag",taskLabel:"Was soll erledigt werden?",assignTo:"Zuweisen an",priority:"Priorität",createTask:"Aufgabe anlegen",localNote:"Hinweis: Aufgaben werden lokal in diesem Browser gespeichert. Die Agenten führen noch keine echten externen KI-Abfragen aus.",allAgents:"KI-Mitarbeiter",taskCenter:"Aufgabenzentrale",approvalCenter:"Deine Freigaben",youDecide:"DU ENTSCHEIDEST",approvalNote:"In dieser Version sind Freigaben ein lokales Demo- und Kontrollsystem. Keine Nachricht oder Zahlung wird automatisch versendet.",navHome:"Start",navTeam:"Team",navTasks:"Aufgaben",navApprovals:"Freigaben",online:"Einsatzbereit",newTask:"Neue Aufgabe",normal:"Normal",high:"Hoch",pending:"Wartet auf Bearbeitung",done:"Erledigt",emptyTasks:"Noch keine Aufgaben. Lege deinen ersten Auftrag an.",emptyApprovals:"Aktuell sind keine Freigaben offen.",approve:"Genehmigen",reject:"Ablehnen",complete:"Als erledigt markieren",created:"Aufgabe wurde angelegt.",required:"Bitte beschreibe zuerst deinen Auftrag.",deleted:"Aufgabe abgelehnt.",approved:"Freigabe erteilt.",taskDone:"Aufgabe abgeschlossen.",task:"Aufgabe",status:"Status",assigned:"Zuständig",remove:"Entfernen",needsApproval:"Freigabe erforderlich"},
- en:{workspace:"YOUR DIGITAL OFFICE",welcome:"Welcome back.",intro:"Your team is ready. Assign a task and keep every important decision under your control.",employees:"Employees",openTasks:"Open tasks",approvals:"Approvals",team:"Your team",fiveReady:"5 roles configured",quickTask:"Quick task",taskLabel:"What needs to be done?",assignTo:"Assign to",priority:"Priority",createTask:"Create task",localNote:"Note: Tasks are stored locally in this browser. Agents do not yet make live external AI requests.",allAgents:"AI employees",taskCenter:"Task center",approvalCenter:"Your approvals",youDecide:"YOU DECIDE",approvalNote:"In this version, approvals are a local demo and control system. No message or payment is sent automatically.",navHome:"Home",navTeam:"Team",navTasks:"Tasks",navApprovals:"Approvals",online:"Ready",newTask:"New task",normal:"Normal",high:"High",pending:"Waiting",done:"Completed",emptyTasks:"No tasks yet. Create your first assignment.",emptyApprovals:"There are no pending approvals.",approve:"Approve",reject:"Reject",complete:"Mark complete",created:"Task created.",required:"Please describe your task first.",deleted:"Task rejected.",approved:"Approval granted.",taskDone:"Task completed.",task:"Task",status:"Status",assigned:"Assigned",remove:"Remove",needsApproval:"Approval required"}
+de:{welcome:"Dein digitales Dropshipping-Büro.",intro:"Finde Produktchancen, bereite Shops vor und plane Marketing – mit deiner Freigabe bei wichtigen Aktionen.",employees:"KI-Agenten",products:"Produktideen",approvals:"Freigaben",team:"Dein KI-Team",quickTask:"Schnellauftrag",taskLabel:"Was soll erledigt werden?",assignTo:"Zuweisen an",priority:"Priorität",createTask:"Aufgabe anlegen",taskNote:"Aufgaben werden lokal gespeichert. Für echte KI-Ausführung nutze die Agenten-Tools.",allAgents:"KI-Mitarbeiter",agentWork:"Agenten-Arbeitsplatz",chooseAgent:"Agent auswählen",agentTask:"Arbeitsauftrag",runAgent:"Agent starten",aiNote:"Ohne Live-Datenquellen sind Trends, Lieferanten und Preise nicht live verifiziert.",requestApproval:"Ergebnis zur Freigabe vorlegen",productFinder:"AI Product Finder",niche:"Produktbereich / Nische",market:"Zielmarkt",count:"Anzahl Ideen",findProducts:"Produktideen analysieren",researchWarning:"Ohne Live-Recherche sind Ergebnisse Hypothesen. Lieferanten, Preise, Nachfrage und rechtliche Anforderungen müssen anhand aktueller Quellen geprüft werden.",savedProducts:"Gespeicherte Produktprojekte",saveProduct:"Analyse als Produktprojekt speichern",storeBuilder:"AI Store Builder",brandName:"Marken- oder Shopname (optional)",storeProduct:"Produkt / Produktidee",tone:"Markenstil",language:"Shop-Sprache",buildStore:"Shop-Konzept erstellen",marketingStudio:"AI Marketing Studio",marketProduct:"Produkt / Marke",channel:"Kanal",contentType:"Inhalt",makeMarketing:"Marketingplan erstellen",taskCenter:"Aufgabenzentrale",approvalCenter:"CEO-Freigaben",youDecide:"DU ENTSCHEIDEST",approvalNote:"Freigaben dokumentieren deine Entscheidung. Sie veröffentlichen oder kaufen nichts automatisch.",navHome:"Start",navTeam:"Agenten",navProducts:"Produkte",navStore:"Shop",navMarketing:"Marketing",online:"Bereit",normal:"Normal",high:"Hoch",pending:"Offen",done:"Erledigt",complete:"Erledigt markieren",approve:"Genehmigen",reject:"Ablehnen",emptyTasks:"Noch keine Aufgaben.",emptyApprovals:"Keine offenen Freigaben.",created:"Aufgabe angelegt.",required:"Bitte zuerst einen Auftrag eingeben.",approved:"Freigabe erteilt.",rejected:"Abgelehnt.",taskDone:"Aufgabe abgeschlossen.",working:"Agent arbeitet …",apiError:"KI-Anfrage fehlgeschlagen. Prüfe Worker und Verbindung.",saved:"Gespeichert.",savedProduct:"Produktprojekt gespeichert.",agentResult:"Agentenergebnis",task:"Aufgabe",assigned:"Zuständig",taskNote2:"Lokale Aufgabenliste"},
+en:{welcome:"Your digital dropshipping office.",intro:"Find product opportunities, prepare stores and plan marketing—with your approval for important actions.",employees:"AI agents",products:"Product ideas",approvals:"Approvals",team:"Your AI team",quickTask:"Quick assignment",taskLabel:"What needs to be done?",assignTo:"Assign to",priority:"Priority",createTask:"Create task",taskNote:"Tasks are stored locally. Use agent tools for live AI execution.",allAgents:"AI employees",agentWork:"Agent workspace",chooseAgent:"Choose agent",agentTask:"Assignment",runAgent:"Run agent",aiNote:"Without live data sources, trends, suppliers and prices are not verified in real time.",requestApproval:"Submit result for approval",productFinder:"AI Product Finder",niche:"Product area / niche",market:"Target market",count:"Number of ideas",findProducts:"Analyze product ideas",researchWarning:"Without live research, results are hypotheses. Suppliers, prices, demand and legal requirements must be verified with current sources.",savedProducts:"Saved product projects",saveProduct:"Save analysis as product project",storeBuilder:"AI Store Builder",brandName:"Brand or store name (optional)",storeProduct:"Product / idea",tone:"Brand style",language:"Store language",buildStore:"Create store concept",marketingStudio:"AI Marketing Studio",marketProduct:"Product / brand",channel:"Channel",contentType:"Content",makeMarketing:"Create marketing plan",taskCenter:"Task center",approvalCenter:"CEO approvals",youDecide:"YOU DECIDE",approvalNote:"Approvals record your decision. They do not publish or purchase anything automatically.",navHome:"Home",navTeam:"Agents",navProducts:"Products",navStore:"Store",navMarketing:"Marketing",online:"Ready",normal:"Normal",high:"High",pending:"Open",done:"Done",complete:"Mark done",approve:"Approve",reject:"Reject",emptyTasks:"No tasks yet.",emptyApprovals:"No pending approvals.",created:"Task created.",required:"Please enter an assignment first.",approved:"Approval granted.",rejected:"Rejected.",taskDone:"Task completed.",working:"Agent is working …",apiError:"AI request failed. Check worker and connection.",saved:"Saved.",savedProduct:"Product project saved.",agentResult:"Agent result",task:"Task",assigned:"Assigned",taskNote2:"Local task list"}
 };
-let lang=localStorage.getItem("aio_lang")||"de", tasks=JSON.parse(localStorage.getItem("aio_tasks")||"[]"), approvals=JSON.parse(localStorage.getItem("aio_approvals")||"[]");
+let lang=localStorage.getItem("aio_lang")||"de";
+let tasks=read("aio_tasks",[]), approvals=read("aio_approvals",[]), products=read("aio_products",[]);
+let lastAgentResult="",lastProductResult="";
+function read(k,d){try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch{return d}}
 const t=k=>words[lang][k]||k, agentName=id=>agents.find(a=>a.id===id)?.name||id;
-function save(){localStorage.setItem("aio_tasks",JSON.stringify(tasks));localStorage.setItem("aio_approvals",JSON.stringify(approvals));render()}
-function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.style.display="block";setTimeout(()=>el.style.display="none",2200)}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.style.display="block";setTimeout(()=>el.style.display="none",2400)}
+function persist(){localStorage.setItem("aio_tasks",JSON.stringify(tasks));localStorage.setItem("aio_approvals",JSON.stringify(approvals));localStorage.setItem("aio_products",JSON.stringify(products));render()}
 function agentCard(a){return `<article class="agent"><div class="agent-top"><div class="agent-icon">${a.icon}</div><div><h4>${a.name}</h4><div class="role">${a.role[lang]}</div></div></div><p>${a.desc[lang]}</p><div class="status"><span class="dot"></span>${t("online")}</div></article>`}
 function render(){
  document.getElementById("dashboardAgents").innerHTML=agents.slice(0,4).map(agentCard).join("");
  document.getElementById("allAgents").innerHTML=agents.map(agentCard).join("");
  document.getElementById("agentCount").textContent=agents.length;
- document.getElementById("openCount").textContent=tasks.filter(x=>x.status!=="done"&&x.status!=="rejected").length;
+ document.getElementById("productCount").textContent=products.length;
  document.getElementById("approvalCount").textContent=approvals.filter(x=>x.status==="pending").length;
- const list=document.getElementById("taskList");
- if(!tasks.length) list.innerHTML=`<div class="empty">${t("emptyTasks")}</div>`;
- else list.innerHTML=tasks.slice().reverse().map(x=>`<div class="task"><div class="task-main"><div class="task-title">${esc(x.text)}</div><div class="task-meta">${t("assigned")}: ${agentName(x.agent)} · ${x.priority}</div><span class="pill ${x.status==="done"?"done":""}">${x.status==="done"?t("done"):t("pending")}</span></div>${x.status!=="done"&&x.status!=="rejected"?`<button class="btn" onclick="completeTask('${x.id}')">${t("complete")}</button>`:""}</div>`).join("");
- const al=document.getElementById("approvalList"), pending=approvals.filter(x=>x.status==="pending");
- al.innerHTML=pending.length?pending.map(x=>`<div class="approval"><b>${esc(x.title)}</b><p>${esc(x.detail)}</p><div class="actions"><button class="btn primary" onclick="approvalAction('${x.id}','approved')">${t("approve")}</button><button class="btn danger" onclick="approvalAction('${x.id}','rejected')">${t("reject")}</button></div></div>`).join(""):`<div class="empty">${t("emptyApprovals")}</div>`;
- document.getElementById("taskSummary").textContent=tasks.length+"";
+ document.getElementById("taskSummary").textContent=tasks.length;
+ document.getElementById("taskList").innerHTML=tasks.length?tasks.slice().reverse().map(x=>`<div class="task"><div class="task-main"><div class="task-title">${esc(x.text)}</div><div class="task-meta">${t("assigned")}: ${agentName(x.agent)} · ${esc(x.priority)}</div><span class="pill ${x.status==="done"?"done":""}">${x.status==="done"?t("done"):t("pending")}</span></div>${x.status!=="done"?`<button class="btn" onclick="completeTask('${x.id}')">${t("complete")}</button>`:""}</div>`).join(""):`<div class="empty">${t("emptyTasks")}</div>`;
+ const pending=approvals.filter(x=>x.status==="pending");
+ document.getElementById("approvalList").innerHTML=pending.length?pending.map(x=>`<div class="approval"><b>${esc(x.title)}</b><p>${esc(x.detail)}</p><div class="actions"><button class="btn primary" onclick="approvalAction('${x.id}','approved')">${t("approve")}</button><button class="btn danger" onclick="approvalAction('${x.id}','rejected')">${t("reject")}</button></div></div>`).join(""):`<div class="empty">${t("emptyApprovals")}</div>`;
+ document.getElementById("productList").innerHTML=products.length?products.slice().reverse().map(p=>`<div class="task"><div class="task-main"><div class="task-title">${esc(p.title)}</div><div class="task-meta">${new Date(p.created).toLocaleString()} · ${esc(p.market)}</div><span class="pill">${esc(p.type)}</span></div></div>`).join(""):`<div class="empty">${t("emptyApprovals")}</div>`;
 }
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function addTask(){const text=document.getElementById("quickText").value.trim();if(!text){toast(t("required"));return}const agent=document.getElementById("quickAgent").value,priority=document.getElementById("quickPriority").value;tasks.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),text,agent,priority,status:"open",created:Date.now()});document.getElementById("quickText").value="";save();toast(t("created"));showView("tasks")}
-function completeTask(id){tasks=tasks.map(x=>x.id===id?{...x,status:"done"}:x);save();toast(t("taskDone"))}
-function approvalAction(id,status){approvals=approvals.map(x=>x.id===id?{...x,status}:x);save();toast(status==="approved"?t("approved"):t("deleted"))}
-function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id));}
+function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id))}
+function addTask(){const value=document.getElementById("quickText").value.trim();if(!value){toast(t("required"));return}tasks.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),text:value,agent:document.getElementById("quickAgent").value,priority:document.getElementById("quickPriority").value,status:"open",created:Date.now()});document.getElementById("quickText").value="";persist();toast(t("created"));showView("tasksView")}
+function completeTask(id){tasks=tasks.map(x=>x.id===id?{...x,status:"done"}:x);persist();toast(t("taskDone"))}
+function approvalAction(id,status){approvals=approvals.map(x=>x.id===id?{...x,status,decided:Date.now()}:x);persist();toast(status==="approved"?t("approved"):t("rejected"))}
+function addApproval(title,detail){approvals.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),title,detail,status:"pending",created:Date.now()});persist();toast(t("saved"));showView("approvalsView")}
+async function askAI(agentId,task,context=""){
+ const a=agents.find(x=>x.id===agentId);
+ const roleText={
+ manager:"You are OFFICE MANAGER, the operations lead of a global dropshipping business. Break work into tasks, coordinate agents, identify decisions needing CEO approval. Never claim actions were executed.",
+ research:"You are RESEARCH AGENT for a global dropshipping business. Evaluate product opportunities, customer problems, competition and supplier due-diligence. Clearly label assumptions. Do not invent live prices, suppliers, sales, trend data or sources. State what must be verified.",
+ office:"You are OFFICE AGENT. Prepare store structure, product pages, FAQs, policies checklist and website drafts. Do not claim a shop was published or legally reviewed.",
+ marketing:"You are MARKETING AGENT. Create ethical marketing plans, social posts, short-video scripts and content calendars. Do not invent performance data or publish anything.",
+ finance:"You are FINANCE & CONTROL. Calculate unit economics only from supplied inputs; mark missing costs as unknown. Include shipping, fees, refunds, taxes and ad costs where relevant. Flag regulatory and product-safety risks. Never guarantee profit."
+ }[agentId];
+ const prompt=`${roleText}\n\nOperating rules: CEO approval is required before spending money, publishing, contacting suppliers/customers, placing orders, changing live stores, or making legal/financial commitments. Current constraint: startup budget EUR 0. Target: worldwide, all product categories, but flag restricted/high-risk categories. Use clear headings and concise actionable steps. Separate verified facts, assumptions, and items requiring live verification.\n\nAssignment:\n${task}\n\nContext:\n${context||"No additional context."}`;
+ const response=await fetch(WORKER_URL+"/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:prompt})});
+ const data=await response.json().catch(()=>({}));
+ if(!response.ok) throw new Error(data.details||data.error||("HTTP "+response.status));
+ if(!data.reply) throw new Error("No reply returned by worker");
+ return data.reply;
+}
+async function runAgent(){
+ const id=document.getElementById("agentSelect").value, task=document.getElementById("agentPrompt").value.trim();
+ if(!task){toast(t("required"));return}
+ const btn=document.getElementById("runAgent"), out=document.getElementById("agentOutput");
+ btn.disabled=true;out.textContent=t("working");
+ try{lastAgentResult=await askAI(id,task);out.textContent=lastAgentResult;document.getElementById("saveAsApproval").style.display="block"}
+ catch(e){out.textContent=t("apiError")+"\n"+e.message;document.getElementById("saveAsApproval").style.display="none"}
+ finally{btn.disabled=false}
+}
+async function runProductFinder(){
+ const niche=document.getElementById("productNiche").value.trim()||"All product categories";
+ const market=document.getElementById("productMarket").value, count=document.getElementById("productNumber").value;
+ const out=document.getElementById("productOutput"),btn=document.getElementById("findProducts");
+ btn.disabled=true;out.textContent=t("working");
+ try{
+  lastProductResult=await askAI("research",`Prepare ${count} product opportunity hypotheses for ${market}. Focus: ${niche}. For each, provide: product concept, customer problem, likely audience, differentiation, risks, validation steps, and what current evidence/prices/supplier data must be collected. Do not fabricate actual suppliers, prices, sales volumes, trend rankings or citations. Add a preliminary 0-100 scoring rubric but state that scores are hypotheses until validated.`);
+  out.textContent=lastProductResult;document.getElementById("saveProductReport").style.display="block";
+ }catch(e){out.textContent=t("apiError")+"\n"+e.message}
+ finally{btn.disabled=false}
+}
+async function runStore(){
+ const product=document.getElementById("storeProduct").value.trim();if(!product){toast(t("required"));return}
+ const name=document.getElementById("brandName").value.trim()||"Brand name to be decided";
+ const context=`Brand: ${name}\nProduct: ${product}\nStyle: ${document.getElementById("brandTone").value}\nLanguage: ${document.getElementById("storeLanguage").value}`;
+ const out=document.getElementById("storeOutput"),btn=document.getElementById("buildStore");btn.disabled=true;out.textContent=t("working");
+ try{lastStoreResult=await askAI("office","Prepare a complete draft store concept: brand positioning, homepage sections, product page copy, FAQs, trust elements, and a checklist of legal/policy pages that need jurisdiction-specific review. Do not invent certifications, guarantees or shipping times.",context);out.textContent=lastStoreResult;document.getElementById("storeApproval").style.display="block"}
+ catch(e){out.textContent=t("apiError")+"\n"+e.message}finally{btn.disabled=false}
+}
+let lastStoreResult="";
+async function runMarketing(){
+ const product=document.getElementById("marketingProduct").value.trim();if(!product){toast(t("required"));return}
+ const context=`Product/brand: ${product}\nChannel: ${document.getElementById("marketingChannel").value}\nDeliverable: ${document.getElementById("marketingType").value}`;
+ const out=document.getElementById("marketingOutput"),btn=document.getElementById("makeMarketing");btn.disabled=true;out.textContent=t("working");
+ try{lastMarketingResult=await askAI("marketing","Create the requested marketing deliverable with audience, positioning, hooks, scripts/captions, CTA, posting schedule and measurable KPIs. Avoid unsupported product claims and deceptive urgency.",context);out.textContent=lastMarketingResult;document.getElementById("marketingApproval").style.display="block"}
+ catch(e){out.textContent=t("apiError")+"\n"+e.message}finally{btn.disabled=false}
+}
+let lastMarketingResult="";
+function applyLang(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i)});
+ document.getElementById("quickAgent").innerHTML=agents.map(a=>`<option value="${a.id}">${a.name}</option>`).join("");
+ document.getElementById("agentSelect").innerHTML=agents.map(a=>`<option value="${a.id}">${a.name}</option>`).join("");
+}
 document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.view)));
-document.getElementById("addQuick").addEventListener("click",addTask);
 document.getElementById("langBtn").addEventListener("click",()=>{lang=lang==="de"?"en":"de";localStorage.setItem("aio_lang",lang);applyLang();render()});
-function applyLang(){document.documentElement.lang=lang;document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i)});document.getElementById("quickText").placeholder=lang==="de"?"Beschreibe deinen Auftrag …":"Describe your assignment …";document.getElementById("quickAgent").innerHTML=agents.map(a=>`<option value="${a.id}">${a.name}</option>`).join("");document.getElementById("quickPriority").innerHTML=lang==="de"?'<option value="Normal">Normal</option><option value="Hoch">Hoch</option>':'<option value="Normal">Normal</option><option value="High">High</option>'}
+document.getElementById("addQuick").addEventListener("click",addTask);
+document.getElementById("runAgent").addEventListener("click",runAgent);
+document.getElementById("findProducts").addEventListener("click",runProductFinder);
+document.getElementById("buildStore").addEventListener("click",runStore);
+document.getElementById("makeMarketing").addEventListener("click",runMarketing);
+document.getElementById("saveAsApproval").addEventListener("click",()=>addApproval("Agent result: "+agentName(document.getElementById("agentSelect").value),lastAgentResult.slice(0,1800)));
+document.getElementById("saveProductReport").addEventListener("click",()=>{products.push({title:"Product research – "+(document.getElementById("productNiche").value||"All categories"),market:document.getElementById("productMarket").value,type:"AI hypothesis report",created:Date.now(),report:lastProductResult});persist();toast(t("savedProduct"))});
+document.getElementById("storeApproval").addEventListener("click",()=>addApproval("Store concept review",lastStoreResult.slice(0,1800)));
+document.getElementById("marketingApproval").addEventListener("click",()=>addApproval("Marketing draft review",lastMarketingResult.slice(0,1800)));
 applyLang();render();
-if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});
 </script>
 </body></html>
